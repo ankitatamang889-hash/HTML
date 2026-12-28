@@ -863,3 +863,65 @@ button:focus-visible {
   }
 
 }
+
+/* ========================================
+   HOBBIES SECTION
+======================================== */
+
+.hobbies-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.hobby-card {
+  padding: 28px 22px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: var(--transition);
+}
+
+.hobby-card:hover {
+  transform: translateY(-6px);
+  background: var(--card-hover);
+  border-color: rgba(167, 139, 250, 0.4);
+}
+
+.hobby-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+  background: rgba(167, 139, 250, 0.1);
+  border-radius: 12px;
+  margin-bottom: 22px;
+}
+
+.hobby-card h3 {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.hobby-card p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Responsive hobbies */
+
+@media (max-width: 900px) {
+  .hobbies-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 380px) {
+  .hobbies-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
